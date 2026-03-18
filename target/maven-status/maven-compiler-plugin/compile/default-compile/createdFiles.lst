@@ -1,0 +1,9 @@
+Connection\MainDashboard.class
+MembersForm.class
+Connection\AttendancePanel.class
+Connection\PaymentsPanel.class
+Connection\MembersPanel.class
+Connection\DBConnection.class
+Connection\MembersPanel$1.class
+Connection\TrainersPanel.class
+Connection\PlansPanel.class
